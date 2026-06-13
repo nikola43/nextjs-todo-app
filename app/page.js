@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 
 const STORAGE_KEY = "todos";
@@ -59,7 +60,12 @@ export default function Home() {
 
   return (
     <main className="container">
-      <h1 className="title">Todos</h1>
+      <div className="page-head">
+        <h1 className="title">Todos</h1>
+        <Link href="/admin" className="nav-link">
+          Admin Files →
+        </Link>
+      </div>
 
       <form className="add-form" onSubmit={addTodo}>
         <input
